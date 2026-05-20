@@ -1,0 +1,15 @@
+{
+    "data":
+    {
+        "username" : "standard_user",
+        "password" : "secret_sauce"
+    }
+
+    ,
+    "checkoutData":
+    {
+        "firstName" : "Isha",
+        "lastName" : "Ansari",
+        "postalCode" : "27001"
+    }
+}
